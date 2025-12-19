@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Сайт про готовку?</title>
+    <link>http://localhost:1313/Hw-03/posts/</link>
+    <description>Recent content in Posts on Сайт про готовку?</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Mon, 15 Dec 2025 20:33:59 +0300</lastBuildDate>
+    <atom:link href="http://localhost:1313/Hw-03/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Второй Пост</title>
+      <link>http://localhost:1313/Hw-03/posts/%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/</link>
+      <pubDate>Mon, 15 Dec 2025 20:33:59 +0300</pubDate>
+      <guid>http://localhost:1313/Hw-03/posts/%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/</guid>
+      <description>&lt;h1 id=&#34;история-1-индейка-с-соусом&#34;&gt;История 1: &amp;ldquo;Индейка с соусом&amp;rdquo;&lt;/h1&gt;&#xA;&lt;p&gt;Однажды мне захотелось сделать что-то эдакое с мясом. Выбор пал на индейку, но встал вопрос: а как приготовить? После некоторых раздумий решил сделать следующее:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Промариновать мясо в соевом соусе.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;что-нужно-для-приготовления&#34;&gt;Что нужно для приготовления?&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Филе индейки(500г)&lt;/li&gt;&#xA;&lt;li&gt;Соевый соус(около 100гр)&lt;/li&gt;&#xA;&lt;li&gt;Специи по вкусу(я брал базилик 2-3 щепотки, 0,5 чайной ложки паприки и молотого перца)&lt;/li&gt;&#xA;&lt;li&gt;2 головки чеснока&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;рецепт&#34;&gt;Рецепт:&lt;/h3&gt;&#xA;&lt;p&gt;Нарезать филе индейки на кубики прмерно 5х5 сантиметров, можно меньше.&#xA;Чеснок в идеале натереть, можно мелко нарезать.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Первый Пост</title>
+      <link>http://localhost:1313/Hw-03/posts/%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/</link>
+      <pubDate>Mon, 15 Dec 2025 20:33:55 +0300</pubDate>
+      <guid>http://localhost:1313/Hw-03/posts/%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/</guid>
+      <description>&lt;h1 id=&#34;история-1-готовка-стрипсов&#34;&gt;История 1: &amp;ldquo;Готовка стрипсов&amp;rdquo;&lt;/h1&gt;&#xA;&lt;p&gt;Поскольку я, как и любой уважающий себя и понимающий свои нужды, человек, я люблю мясо. Больше всего нравится свинина, но и курицу можно приготовить очень даже хорошо.&lt;/p&gt;&#xA;&lt;h2 id=&#34;что-нужно-для-приготовления-стрипсов&#34;&gt;Что нужно для приготовления стрипсов?&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Филе курицы&lt;/li&gt;&#xA;&lt;li&gt;Панировочные сухари(или мука)&lt;/li&gt;&#xA;&lt;li&gt;Яйца&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;рецепт&#34;&gt;Рецепт:&lt;/h3&gt;&#xA;&lt;p&gt;Для начала необходимо нарезать курицу на ломтики толщиной в 1.5-2 сантиметра. Разбив яйцо в миску/тарелку, размешаем его вилкой или любым другим удобным инструментом. Далее в яйцо макаем ломтики мяса, чтобы они полностью покрылись яйцом, далее обваливаем их в панировочных сухарях(можно в муке, но будет не такой объем верхнего слоя). Далее, заготовив мясо, на разогреваем масло на сковороде, и закладываем его жариться.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

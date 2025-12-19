@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:1313/Hw-03/about/</loc>
+    <lastmod>2025-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/Hw-03/about/about/</loc>
+    <lastmod>2025-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/Hw-03/</loc>
+    <lastmod>2025-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/Hw-03/posts/</loc>
+    <lastmod>2025-12-15T20:33:59+03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/Hw-03/posts/%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/</loc>
+    <lastmod>2025-12-15T20:33:59+03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/Hw-03/posts/%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%BF%D0%BE%D1%81%D1%82/</loc>
+    <lastmod>2025-12-15T20:33:55+03:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/Hw-03/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/Hw-03/tags/</loc>
+  </url>
+</urlset>
